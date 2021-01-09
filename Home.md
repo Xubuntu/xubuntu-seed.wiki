@@ -20,6 +20,8 @@ The core seed provides the components for a minimal Xubuntu installation. This i
 
 The desktop seed provides the components for a standard Xubuntu installation. It includes all packages from the core seed, and adds the remaining full desktop experience. This is the seed for packages included in Xubuntu Desktop.
 
+The **desktop.minimal-remove** seed is used for the Minimal install option found in Ubiquity. Packages listed here are removed as one of the final steps of the installation process. This seed is designed to simulate a core seed installation.
+
 ### Live
 
 The live seed provides the additional components used in a Xubuntu live environment. It includes all packages from the desktop seed, and adds a few more for installer support.
