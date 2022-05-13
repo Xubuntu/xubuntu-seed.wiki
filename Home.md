@@ -8,7 +8,7 @@ Learn more about Seed Management on the [Ubuntu Wiki](https://wiki.ubuntu.com/Se
 
 ## Updating the Xubuntu Seeds
 
-Our GitHub repository is a read-only mirror of the seeds as found on Launchpad. To make changes to the seeds, please [submit a new issue](https://bugs.launchpad.net/ubuntu/+source/xubuntu-meta/+filebug) for the xubuntu-meta source package with your changes.
+Our GitHub repository is a read-only mirror of the seeds as found on [Launchpad](https://code.launchpad.net/~xubuntu-dev/ubuntu-seeds/+git/xubuntu). To make changes to the seeds, please [submit a new issue](https://bugs.launchpad.net/ubuntu/+source/xubuntu-meta/+filebug) for the xubuntu-meta source package with your changes.
 
 ## Primary Seeds
 
